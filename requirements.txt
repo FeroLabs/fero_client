@@ -28,7 +28,7 @@ numpy==2.5.1
     # via pandas
 pandas==3.0.5
     # via fero (setup.py)
-pyarrow==25.0.0
+pyarrow==26.0.1
     # via fero (setup.py)
 pycparser==3.0
     # via cffi
